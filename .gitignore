@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.firebase/
+# Jangan sekali-kali simpan kunci service account dalam repo
+*service-account*.json
+*-firebase-adminsdk-*.json

@@ -1,0 +1,13 @@
+{
+  "name": "nombor-sempoi-updater",
+  "private": true,
+  "scripts": {
+    "test": "node test-parse.js",
+    "update": "node update.js",
+    "seed": "node update.js --seed"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "firebase-admin": "12.7.0"
+  }
+}
